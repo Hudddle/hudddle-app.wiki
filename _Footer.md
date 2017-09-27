@@ -1,0 +1,1 @@
+![](https://github.com/Hudddle/hudddle-app/blob/master/public/images/logo.png?raw=true)
