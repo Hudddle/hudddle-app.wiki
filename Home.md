@@ -1,1 +1,3 @@
-Welcome to the hudddle-app wiki!
+Welcome to the huddle-app wiki!
+
+Hudddle makes it easy for you to book a working space in a Cafe. Be it for meetups or working on your business online. If you are a digital nomad, this is suited for you.
